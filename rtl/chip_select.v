@@ -202,7 +202,7 @@ always @(*) begin
         end
 
         pcb_truxton: begin
-            prog_rom_cs       = m68k_cs( 'h000000, 18 );
+            prog_rom_cs       = m68k_cs( 'h000000, 19 ); // Tatsujin Ajax Rev.: 512 KB program window (was 18)
             ram_cs            = m68k_cs( 'h080000, 14 );
 
             frame_done_cs     = m68k_cs( 'h0c0000,  1 );
